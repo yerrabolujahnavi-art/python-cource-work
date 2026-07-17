@@ -8,6 +8,17 @@ Open `views.py` in this folder and find:
 ```python
 # ── STUDENT CODE START ──────────────────────────
 
+
+
+
+
+
+
+
+
+
+
+
 # ── STUDENT CODE END ────────────────────────────
 ```
 
