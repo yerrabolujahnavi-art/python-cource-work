@@ -8,14 +8,19 @@ def index(request):
     message = None
 
     if request.method == 'POST':
-        # ── STUDENT CODE START ──────────────────────────
-        # TASK: Manage the grocery list
-        # - If action is "Add Item": add item_name to grocery_list (avoid duplicates)
-        # - If action is "Remove Item": remove item_name if it exists, else set message = "Item not found"
-        # - If action is "View List": just display the list
-        # - If action is "Clear List": empty the list
-        # Always set message to summarize what happened
-        pass  # ← Remove this line when you write your code
+        # ── STUDENT CODE START ─────────────────────────
+        if action == "Add item":
+            if item_name not in grocery_list:
+                grocery_list.append(item_name)
+                message = "Add" + item_name + "to the list"
+            else:
+                message = item_name + "is already in list"
+        elif action =="view list":
+            message = "viewing the list"
+        elif action == "Clear list":
+            grocery_list = []
+            message = "list cleared"
+    
         # ── STUDENT CODE END ────────────────────────────
 
     context = {
