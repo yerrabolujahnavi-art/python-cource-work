@@ -9,7 +9,7 @@ def index(request):
 
     if request.method == 'POST':
         # ── STUDENT CODE START ─────────────────────────
-        if action == "Add item":
+        if action == "Add Item":
             if item_name not in grocery_list:
                 grocery_list.append(item_name)
                 message = "Add" + item_name + "to the list"
